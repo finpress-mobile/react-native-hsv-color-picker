@@ -24,7 +24,7 @@
     "src/*"
   ],
   "dependencies": {
-    "react-native-linear-gradient": "https://raw.githubusercontent.com/wordpress-mobile/react-native-linear-gradient/8bfaf806ee2d4c0c3b4f001f653825522529e51a/react-native-linear-gradient-2.5.6-wp-1.tgz",
+    "react-native-linear-gradient": "https://raw.githubusercontent.com/wordpress-mobile/react-native-linear-gradient/1452bbbbd6638839822d51e959e663f4b4dd8615/react-native-linear-gradient-2.5.6-wp-2.tgz",
     "tinycolor2": "^1.4.1"
   },
   "devDependencies": {
